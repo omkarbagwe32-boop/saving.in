@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Our Savings Nest</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>💖 Our Savings Nest 💖</h1>
+    <p>Omkar & Anushka’s journey to shared dreams</p>
+  </header>
+
+  <section id="goal">
+    <h2>Goal: Omkar bday on 7 nov</h2>
+    <p>Target: ₹20,000</p>
+    <div class="progress-bar">
+      <div id="progress">0%</div>
+    </div>
+  </section>
+
+  <section id="contribute">
+    <h2>Add Contribution</h2>
+    <form id="saveForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="number" id="amount" placeholder="Amount (₹)" required />
+      <textarea id="note" placeholder="Why are you saving today?" required></textarea>
+      <button type="submit">Add</button>
+  
+    </form>
+  </section>
+
+  <section id="log">
+    <h2>Savings Log</h2>
+    <ul id="logList"></ul>
+  </section>
+
+  <footer>
+    <p>Made with love by Omkar 💕</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
